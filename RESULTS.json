@@ -1,0 +1,15 @@
+{
+ "study": "rsd-rsi-decidability-2026-11-30",
+ "seal": "OMEGA-000000995",
+ "contrasts": 50,
+ "mismatches": 0,
+ "scipy": "1.18.1",
+ "command": [
+  "/usr/bin/python3",
+  "reanalyse.py",
+  "bundle/RSD_ROWS.json",
+  "bundle/RSD_RUN_REPORT.json"
+ ],
+ "stdout": "recomputed 50 contrasts; mismatches 0",
+ "exit_code": 0
+}
